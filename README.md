@@ -167,7 +167,7 @@ La raccomandazione non si basa sulla correlazione (che non dimostra un rapporto 
 ```
 ├── README.md
 ├── Progetto_SQL_Andrea_Zignani.sql      # tutte le query, commentate
-├── Progetto_SQL_di_Andrea_Zignani.pdf   # presentazione completa
+├── Progetto_SQL_di_Andrea_Zignani.pptx.pdf   # presentazione completa
 ├── images/                              # slide dei risultati usate nel README
 └── data/
     ├── world_data_2023_clean.csv
