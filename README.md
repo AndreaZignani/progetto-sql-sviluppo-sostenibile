@@ -187,7 +187,3 @@ La raccomandazione non si basa sulla correlazione (che non dimostra un rapporto 
 - **La scelta della metrica cambia la storia:** media semplice o ponderata, emissioni totali o pro capite, PIL lineare o logaritmico.
 - **Una correlazione alta non basta per una raccomandazione.** Serve un argomento che spieghi il perché.
 - **Leggere bene la definizione degli indicatori evita conclusioni sbagliate:** il "calo delle rinnovabili" in alcuni Paesi è in realtà un progresso.
-
----
-
-**Andrea Zignani** · Studente di Fisica all'Università di Milano-Bicocca, in formazione come Data Analyst / Data Scientist
